@@ -57,13 +57,11 @@ A source text and all its versions are always in the same file.
 ## How it was made
 
 Source sentences come from Språkbanken Text's Swedish Wikipedia corpus, which is annotated by Sparv with
-part of speech, morphology, lemmas, dependency parses and compound analysis. Twelve rules use these
-annotations to insert errors at known places. A corpus-built lexicon supplies real inflected forms, and
+part of speech, morphology, lemmas, dependency parses and compound analysis. Twelve rules, developed
+by Claude, use these annotations to insert errors at known places. A corpus-built lexicon supplies real inflected forms, and
 a balancing sampler spreads errors over types, sub-types, sentence positions and concrete word swaps.
 All steps are seeded; the generator code and instructions for reproducing this exact dataset are in
 the [project's GitHub repository](https://github.com/PawanBarwary/swedish-grammar-scorer) (`datagen/`, `REPRODUCE.md`).
-
-The generator was written by Claude (Anthropic's AI assistant) at the dataset author's direction.
 
 ## Limitations
 

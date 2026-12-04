@@ -1,8 +1,10 @@
 # Swedish grammaticality scorer
 
 Scores Swedish text from 0 (ungrammatical) to 1 (correct) with a fine-tuned Swedish BERT-base
-(125M parameters). It is trained first on generated texts with rule-based grammatical errors, then on
-the task's annotated texts, with a loss that combines cross-entropy and pairwise ranking.
+(125M parameters). The training data was augmented with generated texts: a set of rules developed by
+Claude inserts grammatical errors into correct sentences from Swedish Wikipedia. The model is trained
+first on these texts, then on the task's annotated texts, with a loss that combines cross-entropy and
+pairwise ranking.
 
 ```bash
 pip install -r requirements.txt
@@ -40,12 +42,6 @@ The provided baseline (ModernBERT-large embeddings + SVR) scores 0.528 / 0.783 o
 | `hf_dataset/` | The generated dataset with its card, ready to upload to the Hugging Face Hub |
 | `model_card.md` | Card for the published model (copied into `model/` by the notebook) |
 | `requirements.txt`, `requirements-lock.txt` | Pinned dependencies (Python 3.13.5) |
-
-## Use of AI assistance
-
-The error generator in `datagen/` was written by Claude (Anthropic's AI assistant) at my direction. The
-notebook and the experiment code were also developed with Claude's help. All ideas used in the generator
-are listed in section 3 of the notebook and in `datagen/README.md`.
 
 ## Data and licenses
 
