@@ -1,0 +1,13 @@
+# trained model: published on the Hugging Face Hub, recreated by notebook.ipynb
+model/
+# corpus download and intermediate files (see REPRODUCE.md)
+data/raw/
+data/generated/pilot.jsonl
+data/generated/pilot_train.jsonl
+data/generated/pilot_test.jsonl
+data/generated/pilot_train_quarter.jsonl
+data/generated/AUDIT.md
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+scores.jsonl
