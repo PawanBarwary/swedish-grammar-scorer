@@ -41,7 +41,7 @@ pairs in a batch:
    group); the epoch with the best validation Spearman is kept.
 
 Batch size 16, AdamW (weight decay 0.01), learning rate 3e-5 then 2e-5, 10% linear warmup, max length
-256, seed 0. Code and step-by-step instructions to reproduce from scratch are in the GitHub repository
+256, seed 0. Code and step-by-step instructions to reproduce from scratch are in the [GitHub repository](https://github.com/PawanBarwary/swedish-grammar-scorer)
 (`notebook.ipynb`, `REPRODUCE.md`).
 
 ## Results
